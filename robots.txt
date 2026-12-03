@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iota-nine.github.io/eternal-realm-site/sitemap.xml
