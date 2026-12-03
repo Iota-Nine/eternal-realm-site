@@ -1,41 +1,45 @@
 # ETERNAL REALM
 
-Site de présentation du jeu et de sa future campagne Kickstarter.
+Presentation website for the game and its future Kickstarter campaign.
 
-**Consulter le site : https://iota-nine.github.io/eternal-realm-site/**
+**Visit the website: https://iota-nine.github.io/eternal-realm-site/**
 
-## Contenu
+## Content
 
-- Présentation de l’univers et de l’aventure.
-- Lieux du jeu : Valbrume, Auréval et paysages hors des murs.
-- Galerie de captures du prototype.
-- État du projet et préparation de la campagne.
-- Questions fréquentes et fiche du jeu téléchargeable.
+- The world and the adventure.
+- Locations: Valbrume, Auréval and the countryside beyond the walls.
+- Prototype screenshot gallery.
+- Project status and campaign preparation.
+- Frequently asked questions and a downloadable game overview.
 
-Le site s’adapte aux ordinateurs et aux téléphones. Les onglets et la galerie peuvent être utilisés au clavier. Il n’utilise aucun service externe, formulaire de collecte, suivi publicitaire ni paiement. Aucun compte n’est nécessaire pour le consulter.
+English is the default language. French remains available through the EN / FR switch and at `fr.html`. Both versions are served as complete HTML pages, including localized metadata and game overview downloads. Menus, location tabs, gallery captions and sharing messages follow the selected language.
 
-## Aperçu local
+The website adapts to desktop and mobile screens. Location tabs and the gallery support keyboard navigation. There are no external services, collection forms, advertising trackers or payments. No account is required to view it.
 
-Depuis la racine du dépôt :
+## Local preview
+
+From the repository root:
 
 ```sh
 python -m http.server 4173
 ```
 
-Puis ouvrir http://localhost:4173.
+Then open http://localhost:4173.
 
-## Mise à jour
+## Updates
 
-- `index.html` : textes et structure.
-- `styles.css` : apparence et mise en page.
-- `app.js` : onglets des lieux, galerie et partage.
-- `assets/` : illustrations et polices locales.
-- `eternal-realm-presentation.txt` : fiche du jeu.
+- `index.html`: English page and metadata.
+- `fr.html`: French page and metadata.
+- `styles.css`: appearance and responsive layout.
+- `app.js`: localized place tabs, gallery and sharing controls.
+- `assets/`: local artwork and fonts.
+- `eternal-realm-presentation.txt`: English game overview.
+- `eternal-realm-presentation-fr.txt`: French game overview.
 
-La publication GitHub Pages utilise la racine de la branche `main`. Une mise à jour de cette branche déclenche la publication. Le fichier `.nojekyll` conserve le site sous sa forme statique.
+GitHub Pages publishes the root of the `main` branch. Pushing an update to that branch triggers publication. The `.nojekyll` file keeps the website static.
 
-La campagne Kickstarter est en préparation. Ajouter son véritable lien lors de son ouverture ; aucune campagne ni date de sortie fictive n’est annoncée sur le site.
+The Kickstarter campaign is in preparation. Add its actual link when it launches; the website does not announce a fictional campaign or release date.
 
 ## Images
 
-Les images présentent les décors et des captures du prototype d’ETERNAL REALM. Leur présence dans ce dépôt ne constitue pas une autorisation générale de réutilisation.
+Images show artwork and screenshots from the ETERNAL REALM prototype. Their inclusion in this repository does not grant general permission to reuse them.

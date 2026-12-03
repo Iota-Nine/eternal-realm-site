@@ -1,0 +1,24 @@
+ETERNAL REALM
+Prenez la route. Trouvez votre place.
+
+LE JEU
+Un RPG médiéval fantasy en monde ouvert, en 2D, construit d’abord comme une aventure solo sur PC Windows.
+
+L’exploration, les donjons, les combats et les rencontres en sont les bases. Des villages où revenir, de grandes cités à découvrir et des routes dont le trajet fait partie de l’aventure.
+
+LE POINT DE DÉPART
+Votre groupe vous laisse derrière, au fond d’un donjon. Cette première épreuve pose le ton : commencer petit, apprendre à survivre et gagner sa place.
+
+AUJOURD’HUI
+Le projet dispose d’un prototype avec exploration, habitants persistants, combats, expéditions de guilde et sauvegarde de la progression. Les images présentées sur le site proviennent des décors et des captures de cette version de développement.
+
+LA SUITE
+Consolider les déplacements et les combats, enrichir les donjons, soigner les lieux et approfondir les rencontres. Le périmètre de la future campagne sera présenté avant son lancement.
+
+KICKSTARTER
+Une campagne est en préparation. Aucune date, aucun objectif de financement et aucune contrepartie ne sont annoncés. Aucun financement n’est collecté sur le site de présentation. Aucune date de sortie ni démo publique n’est annoncée à ce stade.
+
+LE SITE
+https://iota-nine.github.io/eternal-realm-site/
+
+Présentation — décembre 2026

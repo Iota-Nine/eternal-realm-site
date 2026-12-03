@@ -1,24 +1,24 @@
 ETERNAL REALM
-Prenez la route. Trouvez votre place.
+A world to explore. A place to belong.
 
-LE JEU
-Un RPG médiéval fantasy en monde ouvert, en 2D, construit d’abord comme une aventure solo sur PC Windows.
+THE GAME
+A 2D open-world medieval fantasy RPG, being developed first as a single-player adventure on Windows PC.
 
-L’exploration, les donjons, les combats et les rencontres en sont les bases. Des villages où revenir, de grandes cités à découvrir et des routes dont le trajet fait partie de l’aventure.
+Exploration, dungeons, combat and encounters are its foundations. Villages to come home to, cities to discover, and roads where getting there is part of the adventure.
 
-LE POINT DE DÉPART
-Votre groupe vous laisse derrière, au fond d’un donjon. Cette première épreuve pose le ton : commencer petit, apprendre à survivre et gagner sa place.
+WHERE IT BEGINS
+Your party leaves you behind, deep in a dungeon. That first ordeal sets the tone: start small, learn to survive and earn your place.
 
-AUJOURD’HUI
-Le projet dispose d’un prototype avec exploration, habitants persistants, combats, expéditions de guilde et sauvegarde de la progression. Les images présentées sur le site proviennent des décors et des captures de cette version de développement.
+TODAY
+The project has a prototype with exploration, persistent characters, combat, guild expeditions and saved progression. The website features artwork and screenshots from this development version.
 
-LA SUITE
-Consolider les déplacements et les combats, enrichir les donjons, soigner les lieux et approfondir les rencontres. Le périmètre de la future campagne sera présenté avant son lancement.
+WHAT COMES NEXT
+Refine movement and combat, add depth to the dungeons, improve each location and give encounters more room to grow. The scope of the future campaign will be presented before it launches.
 
 KICKSTARTER
-Une campagne est en préparation. Aucune date, aucun objectif de financement et aucune contrepartie ne sont annoncés. Aucun financement n’est collecté sur le site de présentation. Aucune date de sortie ni démo publique n’est annoncée à ce stade.
+A campaign is being prepared. No launch date, funding target or rewards have been announced. The website does not collect funding. No release date or public demo has been announced yet.
 
-LE SITE
+WEBSITE
 https://iota-nine.github.io/eternal-realm-site/
 
-Présentation — décembre 2026
+Project overview — December 2026
