@@ -1,24 +1,35 @@
 ETERNAL REALM
-A world to explore. A place to belong.
 
-THE GAME
-A 2D open-world medieval fantasy RPG, being developed first as a single-player adventure on Windows PC.
+A MEDIEVAL FANTASY SANDBOX RPG
 
-Exploration, dungeons, combat and encounters are its foundations. Villages to come home to, cities to discover, and roads where getting there is part of the adventure.
+Maybe it’s a house near the village inn. Maybe it’s a name people recognise at the guild. Or, one day, a seat at the head of the table.
 
-WHERE IT BEGINS
-Your party leaves you behind, deep in a dungeon. That first ordeal sets the tone: start small, learn to survive and earn your place.
+ETERNAL REALM is being built around that freedom: go on an expedition, get to know the people next door, and choose what you want to work towards.
 
-TODAY
-The project has a prototype with exploration, persistent characters, combat, guild expeditions and saved progression. The website features artwork and screenshots from this development version.
+The plan is to let you choose your home, from a modest village to the capital. Housing is a planned feature; these are places from the prototype.
 
-WHAT COMES NEXT
-Refine movement and combat, add depth to the dungeons, improve each location and give encounters more room to grow. The scope of the future campaign will be presented before it launches.
+Towns, routes, forests and dungeons will be distinct areas you travel between. Each place can be built around what happens there.
 
-KICKSTARTER
-A campaign is being prepared. No launch date, funding target or rewards have been announced. The website does not collect funding. No release date or public demo has been announced yet.
+Adventurer — IN THE PROTOTYPE
+Pack a few potions, choose your spells and head underground. Guild expeditions already bring together combat, mechanisms and a return journey.
 
-WEBSITE
+Artisan — PLANNED
+The plan is to give crafting and trade a life of their own: a workshop to run, people to supply and a reason to know the local market.
+
+Landowner — PLANNED
+Buying a home is the first step we want to build. Managing property, resources and a larger domain belongs to the longer-term direction.
+
+Ruler — LONG-TERM AMBITION
+Politics, diplomacy and wars are ambitions for later development. The aim is to let a rise to power open up management and strategy, rather than make it everyone’s destination.
+
+IN DEVELOPMENT NOW — The RPG foundations — A Windows prototype with named characters, combat, learned abilities, saved progression and guild expeditions, including the Forge of the Fallen King.
+
+THE NEXT FOCUS — Everyday life, closer to home — Rework the world into connected areas. Refine Valbrume and its surroundings, then build housing and meaningful local activities around them.
+
+LONGER-TERM DIRECTION — More ways to live — Expand the map through updates. Develop deeper trades and management, then explore factions, politics, rulership and warfare. These systems are not yet implemented.
+
+The campaign is being prepared. Its scope, budget and rewards will be published when they are ready.
+
+No campaign is live yet. No launch date, funding target or release date has been announced.
+
 https://iota-nine.github.io/eternal-realm-site/
-
-Project overview — December 2026

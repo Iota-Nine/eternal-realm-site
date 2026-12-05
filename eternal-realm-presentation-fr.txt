@@ -1,24 +1,35 @@
 ETERNAL REALM
-Prenez la route. Trouvez votre place.
 
-LE JEU
-Un RPG médiéval fantasy en monde ouvert, en 2D, construit d’abord comme une aventure solo sur PC Windows.
+UN RPG SANDBOX MÉDIÉVAL FANTASY
 
-L’exploration, les donjons, les combats et les rencontres en sont les bases. Des villages où revenir, de grandes cités à découvrir et des routes dont le trajet fait partie de l’aventure.
+Une maison près de l’auberge. Un nom que l’on connaît à la guilde. Ou, un jour, une place à la tête du royaume.
 
-LE POINT DE DÉPART
-Votre groupe vous laisse derrière, au fond d’un donjon. Cette première épreuve pose le ton : commencer petit, apprendre à survivre et gagner sa place.
+ETERNAL REALM se construit autour de cette liberté : partir en expédition, apprendre à connaître ses voisins et choisir ce que l’on veut accomplir.
 
-AUJOURD’HUI
-Le projet dispose d’un prototype avec exploration, habitants persistants, combats, expéditions de guilde et sauvegarde de la progression. Les images présentées sur le site proviennent des décors et des captures de cette version de développement.
+L’objectif est de vous laisser choisir votre foyer, du village modeste à la capitale. Le logement reste à développer ; voici des lieux du prototype.
 
-LA SUITE
-Consolider les déplacements et les combats, enrichir les donjons, soigner les lieux et approfondir les rencontres. Le périmètre de la future campagne sera présenté avant son lancement.
+Villes, routes, forêts et donjons seront des zones distinctes entre lesquelles voyager. Chaque lieu pourra être construit autour de ce qui s’y passe.
 
-KICKSTARTER
-Une campagne est en préparation. Aucune date, aucun objectif de financement et aucune contrepartie ne sont annoncés. Aucun financement n’est collecté sur le site de présentation. Aucune date de sortie ni démo publique n’est annoncée à ce stade.
+Aventurier — DANS LE PROTOTYPE
+Quelques potions, des sorts choisis et une descente sous terre. Les expéditions de la guilde réunissent déjà combats, mécanismes et retour au village.
 
-LE SITE
-https://iota-nine.github.io/eternal-realm-site/
+Artisan — PRÉVU
+Le projet prévoit de donner une vraie place à l’artisanat et au commerce : un atelier à tenir, des habitants à approvisionner et un marché à connaître.
 
-Présentation — décembre 2026
+Propriétaire — PRÉVU
+L’achat d’une maison sera la première étape à construire. La gestion de propriétés, de ressources et d’un domaine appartient à la direction de plus long terme.
+
+Souverain — AMBITION À LONG TERME
+Politique, diplomatie et guerres sont prévues pour plus tard. L’idée est qu’une ascension au pouvoir ouvre la gestion et la stratégie, sans en faire la destination de tout le monde.
+
+EN DÉVELOPPEMENT — Les bases du RPG — Un prototype Windows avec des personnages nommés, des combats, des compétences à apprendre, une progression sauvegardée et des expéditions de guilde, dont la Forge du Roi Déchu.
+
+LA PROCHAINE PRIORITÉ — La vie locale et le logement — Réorganiser le monde en zones reliées. Affiner Valbrume et ses alentours, puis y construire le logement et des activités locales intéressantes.
+
+À PLUS LONG TERME — D’autres façons de vivre — Agrandir la carte par mises à jour. Développer les métiers et la gestion, puis les factions, la politique, le pouvoir et les guerres. Ces systèmes ne sont pas encore implémentés.
+
+La campagne se prépare. Son périmètre, son budget et ses récompenses seront présentés lorsqu’ils seront prêts.
+
+La campagne n’est pas encore ouverte. Aucune date de lancement, somme à collecter ou date de sortie n’a été annoncée.
+
+https://iota-nine.github.io/eternal-realm-site/fr.html
